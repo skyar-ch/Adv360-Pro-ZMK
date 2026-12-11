@@ -62,8 +62,8 @@
       display-name = "Base";
       bindings = <
         &kp EQUAL &kp N1      &kp N2          &kp N3              &kp N4            &kp N5 &tog 1                                                                      &mo 3         &kp N6 &kp N7              &kp N8               &kp N9           &kp N0              &kp MINUS
-        &kp TAB   &kp Q       &kp W           &kp E               &kp R             &kp T  &tog 4                                                                      &pubkeys      &kp Y  &kp U               &kp I                &kp O            &kp P               &kp BSLH
-        &kp ESC   &hm LGUI A   &hm LEFT_ALT S  &hm LEFT_CONTROL D  &hsl LEFT_SHIFT F &kp G  &mo 5                 &kp LGUI &kp LALT    &kp RCTRL &kp RGUI               &kp LA(LSHFT) &kp H  &hsr RIGHT_SHIFT J  &hm RIGHT_CONTROL K  &hm RIGHT_ALT L  &hm RIGHT_GUI SEMI &kp SQT
+        &kp TAB   &kp Q       &kp W           &kp E               &kp R             &kp T  &mo 5                                                                       &pubkeys      &kp Y  &kp U               &kp I                &kp O            &kp P               &kp BSLH
+        &kp ESC   &hm LGUI A   &hm LEFT_ALT S  &hm LEFT_CONTROL D  &hsl LEFT_SHIFT F &kp G  &to 4                 &kp LGUI &kp LALT    &kp RCTRL &kp RGUI               &kp LA(LSHFT) &kp H  &hsr RIGHT_SHIFT J  &hm RIGHT_CONTROL K  &hm RIGHT_ALT L  &hm RIGHT_GUI SEMI &kp SQT
         &kp LSHFT &kp Z       &kp X           &kp C               &kp V             &kp B                                 &kp HOME    &kp PG_UP                                      &kp N  &kp M               &kp COMMA            &kp DOT          &kp FSLH            &kp RSHFT
         &mo 2     &kp GRAVE   &kp CAPS        &kp LEFT            &kp RIGHT                             &kp BSPC &kp DEL &kp END    &kp PG_DN &kp ENTER &kp SPACE                           &kp UP              &kp DOWN             &kp LBKT         &kp RBKT            &mo 2
       >;
@@ -105,7 +105,7 @@
       bindings = <
         &trans &trans &trans &trans &trans &trans &trans                                           &trans &trans &trans &trans &trans &trans   &trans
         &trans &trans &trans &trans &trans &trans &trans                                           &trans &trans &trans &trans &trans &trans   &trans
-        &trans &kp A  &kp S  &kp D  &kp F  &trans &trans        &trans &trans &trans &trans        &trans &trans &kp J  &kp K  &kp L  &kp SEMI &trans
+        &trans &kp A  &kp S  &kp D  &kp F  &trans &trans        &trans &trans &trans &to 6         &trans &trans &kp J  &kp K  &kp L  &kp SEMI &trans
         &trans &trans &trans &trans &trans &trans                      &trans &trans                      &trans &trans &trans &trans &trans   &trans
         &trans &trans &trans &trans &trans               &trans &trans &trans &trans &trans &trans               &trans &trans &trans &trans   &trans
       >;
@@ -118,6 +118,22 @@
         &trans &trans &trans &trans &trans &trans &trans        &trans &trans &trans &trans        &trans &kp C_PREV &kp C_VOL_DN &kp C_VOL_UP &kp C_NEXT &trans &trans
         &trans &trans &trans &trans &trans &trans                      &trans &trans                      &trans &kp C_MUTE &trans &trans &trans &trans
         &trans &trans &trans &trans &trans               &trans &trans &trans &trans &trans &kp C_PP               &trans &trans &trans &trans &trans
+      >;
+    };
+
+    // WoW: tap the key next to G from NoHRM to get here, tap again for Base.
+    // Both number rows sit on top, and the QWE/ASD cluster moves down a row
+    // and right a column so W lands on the D bump. Right hand is HRM-free.
+    // Thumb: Space, Alt (third action bar modifier), Tab target, Esc, Enter
+    // for chat, and \ as a spare bind. ` in the top corner is a spare too.
+    game {
+      display-name = "Game";
+      bindings = <
+        &kp GRAVE &kp N1   &kp N2  &kp N3 &kp N4 &kp N5 &kp MINUS                                &trans &trans &trans &trans &trans &trans   &trans
+        &kp M   &kp N6     &kp N7  &kp N8 &kp N9 &kp N0 &kp EQUAL                                  &trans &trans &trans &trans &trans &trans   &trans
+        &kp G   &kp LSHFT  &kp Q   &kp W  &kp E  &kp R  &to 0     &kp TAB &kp ESC    &trans &trans  &trans &trans &kp J  &kp K  &kp L  &kp SEMI &trans
+        &kp V   &kp LCTRL  &kp A   &kp S  &kp D  &kp F                  &kp ENTER &trans                &trans &trans &trans &trans &trans   &trans
+        &kp B   &kp T      &kp Z   &kp X  &kp C           &kp SPACE &kp LALT &kp BSLH  &trans &trans &trans        &trans &trans &trans &trans   &trans
       >;
     };
 
