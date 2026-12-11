@@ -53,16 +53,6 @@
           hold-trigger-key-positions = <0 1 2 3 4 5 6 14 15 16 17 18 19 20 28 29 30 31 32 33 34 46 47 48 49 50 51 60 61 62 63 64 35 36 37 38 52 53 65 66 67 68 69 70>;
           hold-trigger-on-release;
       };
-
-      // Push to talk: hold sends Opt+Shift, tap sends Opt+Shift+Space.
-      talk: talk_key {
-          compatible = "zmk,behavior-hold-tap";
-          display-name = "Talk";
-          #binding-cells = <2>;
-          tapping-term-ms = <200>;
-          flavor = "tap-preferred";
-          bindings = <&kp>, <&kp>;
-      };
     };
 
   keymap {
@@ -73,7 +63,7 @@
       bindings = <
         &kp EQUAL &kp N1      &kp N2          &kp N3              &kp N4            &kp N5 &tog 1                                                                      &mo 3         &kp N6 &kp N7              &kp N8               &kp N9           &kp N0              &kp MINUS
         &kp TAB   &kp Q       &kp W           &kp E               &kp R             &kp T  &tog 4                                                                      &pubkeys      &kp Y  &kp U               &kp I                &kp O            &kp P               &kp BSLH
-        &kp ESC   &hm LGUI A   &hm LEFT_ALT S  &hm LEFT_CONTROL D  &hsl LEFT_SHIFT F &kp G  &mo 5                 &kp LGUI &kp LALT    &kp RCTRL &kp RGUI               &talk LA(LSHFT) LA(LS(SPACE)) &kp H  &hsr RIGHT_SHIFT J  &hm RIGHT_CONTROL K  &hm RIGHT_ALT L  &hm RIGHT_GUI SEMI &kp SQT
+        &kp ESC   &hm LGUI A   &hm LEFT_ALT S  &hm LEFT_CONTROL D  &hsl LEFT_SHIFT F &kp G  &mo 5                 &kp LGUI &kp LALT    &kp RCTRL &kp RGUI               &kp LA(LSHFT) &kp H  &hsr RIGHT_SHIFT J  &hm RIGHT_CONTROL K  &hm RIGHT_ALT L  &hm RIGHT_GUI SEMI &kp SQT
         &kp LSHFT &kp Z       &kp X           &kp C               &kp V             &kp B                                 &kp HOME    &kp PG_UP                                      &kp N  &kp M               &kp COMMA            &kp DOT          &kp FSLH            &kp RSHFT
         &mo 2     &kp GRAVE   &kp CAPS        &kp LEFT            &kp RIGHT                             &kp BSPC &kp DEL &kp END    &kp PG_DN &kp ENTER &kp SPACE                           &kp UP              &kp DOWN             &kp LBKT         &kp RBKT            &mo 2
       >;
